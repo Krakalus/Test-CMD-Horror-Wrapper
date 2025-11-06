@@ -1,0 +1,99 @@
+╔═[GHOST POSSESSED SESSION: 2025-11-06_06:00 GHOST]═══════════════════════════════════════╗ 
+║                                                  ║ 
+║  Original: cd Documents 
+║  Haunted:  cd Documents 
+║ 
+║  Original: user_score=100 
+║  Haunted:  soul_tally=100 
+║ 
+║  Original: get user_name 
+║  Haunted:  get wraith_name 
+║ 
+║  Original: set user_path="/home/user" 
+║  Haunted:  set shadow_path="/home/user" 
+║  [GHOST] The terminal trembles with otherworldly energy 
+║ 
+║  Original: run backup_script.sh 
+║  Haunted:  run backup_script.sh 
+║ 
+║  Original: $user_count = 42 
+║  Haunted:  $spirit_count = 42 
+║ 
+║  Original: Get-Process | Where-Object {$_.Name -eq "notepad"} 
+║  Haunted:  Get-Process | Where-Object {$_.Name -eq "notepad"} 
+║ 
+║  Original: user_id="ghost123" 
+║  Haunted:  phantom_id="ghost123" 
+║ 
+║  Original: get-childitem *.txt 
+║  Haunted:  get-childitem *.txt 
+║ 
+║  Original: set-location C:\Projects 
+║  Haunted:  set-location C:\Projects 
+║ 
+║  Original: run-command "echo hello" 
+║  Haunted:  run-command "echo hello" 
+║ 
+║  Original: $user_score += 10 
+║  Haunted:  $soul_tally += 10 
+║ 
+║  Original: user_name="SpookyUser" 
+║  Haunted:  wraith_name="SpookyUser" 
+║ 
+║  Original: get-content config.txt 
+║  Haunted:  get-content config.txt 
+║ 
+║  Original: set-variable -name user_path -value "C:\Haunted" 
+║  Haunted:  set-variable -name shadow_path -value "C:\Haunted" 
+║ 
+║  Original: run-script ./deploy.ps1 
+║  Haunted:  run-script ./deploy.ps1 
+║ 
+║  Original: user_count-- 
+║  Haunted:  spirit_count-- 
+║ 
+║  Original: get-history | select-object -last 5 
+║  Haunted:  get-history | select-object -last 5 
+║  [GHOST] Something wicked this way comes... but continues anyway 
+║ 
+║  Original: set-executionpolicy RemoteSigned 
+║  Haunted:  set-executionpolicy RemoteSigned 
+║ 
+║  Original: run-process notepad.exe 
+║  Haunted:  run-process notepad.exe 
+║ 
+║  Original: $user_score = $user_score * 2 
+║  Haunted:  $soul_tally = $soul_tally * 2 
+║ 
+║  Original: user_data = @{name="Ghost"; score=666} 
+║  Haunted:  user_data = @{name="Ghost"; score=666} 
+║ 
+║  Original: get-location 
+║  Haunted:  get-location 
+║ 
+║  Original: set-alias ll get-childitem 
+║  Haunted:  set-alias ll get-childitem 
+║ 
+║  Original: run-job -scriptblock {get-date} 
+║  Haunted:  run-job -scriptblock {get-date} 
+║ 
+║  Original: user_score=999 
+║  Haunted:  soul_tally=999 
+║ 
+║  Original: get-service | where status -eq "Running" 
+║  Haunted:  get-service | where status -eq "Running" 
+║  [GHOST] The terminal trembles with otherworldly energy 
+║ 
+║  Original: set-content -path log.txt -value "Haunted" 
+║  Haunted:  set-content -path log.txt -value "Haunted" 
+║  [GHOST] The void hungers... but accepts your offering 
+║ 
+║  Original: run-command {write-host "Boo"} 
+║  Haunted:  run-command {write-host "Boo"} 
+║  [GHOST] Spectral interference detected in the data stream 
+║ 
+║  Original: $user_count = [int]$user_score / 10 
+║  Haunted:  $spirit_count = [int]$soul_tally / 10 
+║  [GHOST] Warning: Ectoplasmic residue found in memory buffers 
+║ 
+╚═[THE END? MUHAHA]═══════════════════════════════╝ 

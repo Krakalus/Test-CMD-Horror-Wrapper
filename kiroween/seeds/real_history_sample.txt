@@ -1,0 +1,10 @@
+﻿cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; .\haunt.bat -MockMode
+cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; echo 1 | .\ghost.bat
+cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; (echo 2; echo y) | .\ghost.bat
+cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; echo "2`ny" | .\ghost.bat
+cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; .\haunt.bat
+PS C:\Users\shakthiganeshan.thev\testdev\kiroween> cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; .\haunt.batcd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; .\haunt.bat
+Test-Path "C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt"
+powershell -Command "try { Get-Content 'C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt' -ErrorAction Stop -Tail 5 } catch { Write-Host 'Error: ' + $_.Exception.Message }"
+Get-Content "C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt" -Tail 10 | Out-File "kiroween\seeds\real_history_sample.txt" -Encoding UTF8
+Get-Content "C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt" -Tail 10 | Out-File "seeds\real_history_sample.txt" -Encoding UTF8

@@ -1,0 +1,31 @@
+cd "c:\Users\shakthiganeshan.thev\testdev\kiroween" ; .\haunt.bat -MockMode
+echo 1 | .\ghost.bat
+powershell -Command "try { Get-Content 'C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt' -ErrorAction Stop -Tail 5 } catch { Write-Host 'Error: ' + $_.Exception.Message }"
+Test-Path "C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt"
+Get-Content "C:\Users\shakthiganeshan.thev\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt"
+run backup_script.sh
+$user_count = 42
+Get-Process | Where-Object {$_.Name -eq "notepad"}
+user_id="ghost123"
+get-childitem *.txt
+set-location C:\Projects
+run-command "echo hello"
+$user_score += 10
+user_name="SpookyUser"
+get-content config.txt
+set-variable -name user_path -value "C:\Haunted"
+run-script ./deploy.ps1
+user_count--
+get-history | select-object -last 5
+set-executionpolicy RemoteSigned
+run-process notepad.exe
+$user_score = $user_score * 2
+user_data = @{name="Ghost"; score=666}
+get-location
+set-alias ll get-childitem
+run-job -scriptblock {get-date}
+user_score=999
+get-service | where status -eq "Running"
+set-content -path log.txt -value "Haunted"
+run-command {write-host "Boo!"}
+$user_count = [int]$user_score / 10
